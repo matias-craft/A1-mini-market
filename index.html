@@ -7,23 +7,39 @@
     <link rel="stylesheet" href="style.css" />
   </head>
   <body>
-    <nav class="main-nav">
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
+    <!-- ── NAVIGATION ── -->
+    <nav class="main-nav" aria-label="Main navigation">
       <div class="nav-container">
-        <div class="logo">
-          <img id="A1-logo" src="images/A1-logo.jpg" alt="A1 Mini Market" />
-        </div>
-        <ul class="nav-links">
-          <li><a href="index.html" class="active">Home</a></li>
+        <a href="index.html" class="logo" aria-label="A1 Mini Market – home">
+          <img
+            id="A1-logo"
+            src="images/A1-logo.jpg"
+            alt="A1 Mini Market logo" />
+        </a>
+        <ul class="nav-links" role="list">
+          <li>
+            <a href="index.html" class="active" aria-current="page">Home</a>
+          </li>
           <li><a href="departments.html">The Collection</a></li>
           <li><a href="contact.html">Visit Us</a></li>
-          <li><button id="theme-toggle">🌙 Dark Mode</button></li>
+          <li>
+            <button
+              id="theme-toggle"
+              aria-pressed="false"
+              aria-label="Toggle dark mode">
+              🌙 Dark Mode
+            </button>
+          </li>
         </ul>
       </div>
     </nav>
 
+    <!-- ── HERO ── -->
     <header class="hero">
       <div class="hero-content">
-        <h1>Taste the World.</h1>
+        <h1>Taste the <em>World.</em></h1>
         <p>
           Authentic ingredients from Latin America and Asia. Your passport to
           flavor.
@@ -31,62 +47,76 @@
       </div>
     </header>
 
-    <section class="container">
-      <div class="section-header">
-        <h2>Beyond the Everyday</h2>
-        <p>We don't stock the basics. We stock the extraordinary.</p>
-      </div>
-      <div class="dept-grid">
-        <div class="dept-card">
-          <div class="dept-img">
-            <img src="images/latin-aisle.jpg" alt="Latin Flavors" />
-          </div>
-          <div class="dept-info">
-            <h3>Latin Heritage</h3>
-            <p>
-              Authentic chiles, specialty maize flours, and the finest dulce de
-              leche.
-            </p>
-          </div>
-        </div>
-        <div class="dept-card">
-          <div class="dept-img">
-            <img src="images/asian-aisle.jpg" alt="Asian Flavors" />
-          </div>
-          <div class="dept-info">
-            <h3>Asian Essentials</h3>
-            <p>
-              Rare teas, premium regional rices, and artisanal sauces from Tokyo
-              to Bangkok.
-            </p>
-          </div>
-        </div>
-      </div>
-    </section>
+    <!-- ── MAIN CONTENT ── -->
+    <main id="main-content">
+      <!-- ── FEATURED DEPARTMENTS ── -->
+      <section class="container" aria-labelledby="featured-heading">
+        <header class="section-header">
+          <h2 id="featured-heading">Beyond the Everyday</h2>
+          <p>We don't stock the basics. We stock the extraordinary.</p>
+        </header>
 
+        <ul class="dept-grid" role="list">
+          <li class="dept-card">
+            <figure class="dept-img">
+              <img
+                src="images/latin-aisle.jpg"
+                alt="Colorful display of Latin American food products" />
+            </figure>
+            <article class="dept-info">
+              <h3>Latin Heritage</h3>
+              <p>
+                Authentic chiles, specialty maize flours, and the finest dulce
+                de leche.
+              </p>
+            </article>
+          </li>
+
+          <li class="dept-card">
+            <figure class="dept-img">
+              <img
+                src="images/asian-aisle.jpg"
+                alt="Selection of Asian pantry staples and sauces" />
+            </figure>
+            <article class="dept-info">
+              <h3>Asian Essentials</h3>
+              <p>
+                Rare teas, premium regional rices, and artisanal sauces from
+                Tokyo to Bangkok.
+              </p>
+            </article>
+          </li>
+        </ul>
+      </section>
+    </main>
+
+    <!-- ── FOOTER ── -->
     <footer>
-      <div class="footer-grid">
-        <div class="footer-col">
+      <nav class="footer-grid" aria-label="Footer information">
+        <section class="footer-col" aria-label="About">
           <h4>A1 Specialty Market</h4>
           <p>Curating the world's most famous flavors for your kitchen.</p>
-        </div>
-        <div class="footer-col">
+        </section>
+
+        <section class="footer-col" aria-label="Contact information">
           <h4>Contact Info</h4>
-          <p>📍 2835 Pembina Hwy unit 5, Winnipeg, MB R3T 4Z8</p>
-          <p>📞 (204) 555-0198</p>
-        </div>
-        <div class="footer-col">
+          <address>
+            <p>📍 2835 Pembina Hwy unit 5, Winnipeg, MB R3T 4Z8</p>
+            <p>📞 <a href="tel:+12045550198">(204) 555-0198</a></p>
+          </address>
+        </section>
+
+        <section class="footer-col" aria-label="Store hours">
           <h4>Hours</h4>
-          <p>
-            🕒 Mon-Sat: 10am - 8pm <br />
-            🕒 Sunday: 10am - 7pm
-          </p>
-        </div>
-      </div>
-      <div class="footer-bottom">
+          <p>🕒 Mon–Sat: 10am – 8pm<br />🕒 Sunday: 10am – 7pm</p>
+        </section>
+      </nav>
+
+      <p class="footer-bottom">
         &copy; 2026 A1 Mini Market. Specialty Imports.
-      </div>
+      </p>
     </footer>
+
     <script src="script.js"></script>
   </body>
 </html>

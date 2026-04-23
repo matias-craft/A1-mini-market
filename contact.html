@@ -7,36 +7,70 @@
     <link rel="stylesheet" href="style.css" />
   </head>
   <body>
-    <nav class="main-nav">
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
+    <!-- ── NAVIGATION ── -->
+    <nav class="main-nav" aria-label="Main navigation">
       <div class="nav-container">
-        <div class="logo">
-          <img id="A1-logo" src="images/A1-logo.jpg" alt="A1 Mini Market" />
-        </div>
-        <ul class="nav-links">
+        <a href="index.html" class="logo" aria-label="A1 Mini Market – home">
+          <img
+            id="A1-logo"
+            src="images/A1-logo.jpg"
+            alt="A1 Mini Market logo" />
+        </a>
+        <ul class="nav-links" role="list">
           <li><a href="index.html">Home</a></li>
           <li><a href="departments.html">The Collection</a></li>
-          <li><a href="contact.html" class="active">Visit Us</a></li>
-          <li><button id="theme-toggle">🌙 Dark Mode</button></li>
+          <li>
+            <a href="contact.html" class="active" aria-current="page"
+              >Visit Us</a
+            >
+          </li>
+          <li>
+            <button
+              id="theme-toggle"
+              aria-pressed="false"
+              aria-label="Toggle dark mode">
+              🌙 Dark Mode
+            </button>
+          </li>
         </ul>
       </div>
     </nav>
 
-    <div class="container">
-      <div class="section-header"><h2>Find Us</h2></div>
-      <div class="dept-grid">
-        <div class="dept-card" style="padding: 40px; text-align: center">
-          <h3>Location</h3>
-          <p>📍2835 Pembina Hwy unit 5, Winnipeg, MB R3T 4Z8</p>
-        </div>
-        <div class="dept-card" style="padding: 40px; text-align: center">
-          <h3>Store Hours</h3>
-          <p>
-            🕒 Mon-Sat: 10am - 8pm <br />
-            🕒 Sunday: 10am - 7pm
-          </p>
-        </div>
-      </div>
-    </div>
+    <!-- ── MAIN CONTENT ── -->
+    <main id="main-content">
+      <!-- ── FIND US ── -->
+      <section class="container" aria-labelledby="find-us-heading">
+        <header class="section-header">
+          <h2 id="find-us-heading">Find Us</h2>
+        </header>
+
+        <ul class="dept-grid" role="list">
+          <li class="dept-card" style="padding: 40px; text-align: center">
+            <h3>Location</h3>
+            <address>
+              📍
+              <a
+                href="https://maps.google.com/?q=2835+Pembina+Hwy+unit+5+Winnipeg+MB+R3T+4Z8"
+                target="_blank"
+                rel="noopener noreferrer">
+                2835 Pembina Hwy unit 5, Winnipeg, MB R3T 4Z8
+              </a>
+            </address>
+          </li>
+
+          <li class="dept-card" style="padding: 40px; text-align: center">
+            <h3>Store Hours</h3>
+            <p>
+              🕒 Mon–Sat: 10am – 8pm<br />
+              🕒 Sunday: 10am – 7pm
+            </p>
+          </li>
+        </ul>
+      </section>
+    </main>
+
     <script src="script.js"></script>
   </body>
 </html>

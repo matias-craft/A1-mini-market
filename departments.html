@@ -7,95 +7,135 @@
     <link rel="stylesheet" href="style.css" />
   </head>
   <body>
-    <nav class="main-nav">
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
+    <!-- ── NAVIGATION ── -->
+    <nav class="main-nav" aria-label="Main navigation">
       <div class="nav-container">
-        <div class="logo">
-          <img id="A1-logo" src="images/A1-logo.jpg" alt="A1 Mini Market" />
-        </div>
-        <ul class="nav-links">
+        <a href="index.html" class="logo" aria-label="A1 Mini Market – home">
+          <img
+            id="A1-logo"
+            src="images/A1-logo.jpg"
+            alt="A1 Mini Market logo" />
+        </a>
+        <ul class="nav-links" role="list">
           <li><a href="index.html">Home</a></li>
-          <li><a href="departments.html" class="active">The Collection</a></li>
+          <li>
+            <a href="departments.html" class="active" aria-current="page"
+              >The Collection</a
+            >
+          </li>
           <li><a href="contact.html">Visit Us</a></li>
-          <li><button id="theme-toggle">🌙 Dark Mode</button></li>
+          <li>
+            <button
+              id="theme-toggle"
+              aria-pressed="false"
+              aria-label="Toggle dark mode">
+              🌙 Dark Mode
+            </button>
+          </li>
         </ul>
       </div>
     </nav>
 
-    <div class="container">
-      <div class="section-header"><h2>Our Specialty Aisles</h2></div>
-      <div class="dept-grid">
-        <div class="dept-card">
-          <div class="dept-img">
-            <img src="images/latin-aisle.jpg" alt="Latin" />
-          </div>
-          <div class="dept-info">
-            <h3>The Latin Quarter</h3>
-            <p>
-              Imported snacks, yerba mate, and authentic ingredients for
-              regional classics.
-            </p>
-          </div>
-        </div>
-        <div class="dept-card">
-          <div class="dept-img">
-            <img src="images/asian-aisle.jpg" alt="East Asia" />
-          </div>
-          <div class="dept-info">
-            <h3>Far East Pantry</h3>
-            <p>
-              High-end soy sauces, miso, and specialty ramen you won't find
-              anywhere else.
-            </p>
-          </div>
-        </div>
-        <div class="dept-card">
-          <div class="dept-img">
-            <img src="images/global-frozen.jpg" alt="Frozen" />
-          </div>
-          <div class="dept-info">
-            <h3>Frozen Discoveries</h3>
-            <p>
-              Authentic dumplings, empanadas, and tropical fruit pulps for
-              smoothies.
-            </p>
-          </div>
-        </div>
-        <div class="dept-card">
-          <div class="dept-img">
-            <img src="images/pantry.jpg" alt="Spices" />
-          </div>
-          <div class="dept-info">
-            <h3>The Spice Vault</h3>
-            <p>
-              Hand-selected spices from the heart of Asia and South America.
-            </p>
-          </div>
-        </div>
-      </div>
-    </div>
+    <!-- ── MAIN CONTENT ── -->
+    <main id="main-content">
+      <!-- ── SPECIALTY AISLES ── -->
+      <section class="container" aria-labelledby="aisles-heading">
+        <header class="section-header">
+          <h2 id="aisles-heading">Our Specialty Aisles</h2>
+        </header>
+
+        <ul class="dept-grid" role="list">
+          <li class="dept-card">
+            <figure class="dept-img">
+              <img
+                src="images/latin-food.jpg"
+                alt="Latin American aisle with imported snacks and yerba mate" />
+            </figure>
+            <article class="dept-info">
+              <h3>The Latin Quarter</h3>
+              <p>
+                Imported snacks, yerba mate, and authentic ingredients for
+                regional classics.
+              </p>
+            </article>
+          </li>
+
+          <li class="dept-card">
+            <figure class="dept-img">
+              <img
+                src="images/asian-aisle.jpg"
+                alt="East Asian pantry section featuring soy sauces and miso" />
+            </figure>
+            <article class="dept-info">
+              <h3>Far East Pantry</h3>
+              <p>
+                High-end soy sauces, miso, and specialty ramen you won't find
+                anywhere else.
+              </p>
+            </article>
+          </li>
+
+          <li class="dept-card">
+            <figure class="dept-img">
+              <img
+                src="images/global-frozen.jpg"
+                alt="Frozen section with dumplings, empanadas, and tropical fruit pulps" />
+            </figure>
+            <article class="dept-info">
+              <h3>Frozen Discoveries</h3>
+              <p>
+                Authentic dumplings, empanadas, and tropical fruit pulps for
+                smoothies.
+              </p>
+            </article>
+          </li>
+
+          <li class="dept-card">
+            <figure class="dept-img">
+              <img
+                src="images/pantry.jpg"
+                alt="Spice vault with hand-selected spices from Asia and South America" />
+            </figure>
+            <article class="dept-info">
+              <h3>The Spice Vault</h3>
+              <p>
+                Hand-selected spices from the heart of Asia and South America.
+              </p>
+            </article>
+          </li>
+        </ul>
+      </section>
+    </main>
+
+    <!-- ── FOOTER ── -->
     <footer>
-      <div class="footer-grid">
-        <div class="footer-col">
+      <nav class="footer-grid" aria-label="Footer information">
+        <section class="footer-col" aria-label="About">
           <h4>A1 Specialty Market</h4>
           <p>Curating the world's most famous flavors for your kitchen.</p>
-        </div>
-        <div class="footer-col">
+        </section>
+
+        <section class="footer-col" aria-label="Contact information">
           <h4>Contact Info</h4>
-          <p>📍 2835 Pembina Hwy unit 5, Winnipeg, MB R3T 4Z8</p>
-          <p>📞 (204) 555-0198</p>
-        </div>
-        <div class="footer-col">
+          <address>
+            <p>📍 2835 Pembina Hwy unit 5, Winnipeg, MB R3T 4Z8</p>
+            <p>📞 <a href="tel:+12045550198">(204) 555-0198</a></p>
+          </address>
+        </section>
+
+        <section class="footer-col" aria-label="Store hours">
           <h4>Hours</h4>
-          <p>
-            🕒 Mon-Sat: 10am - 8pm <br />
-            🕒 Sunday: 10am - 7pm
-          </p>
-        </div>
-      </div>
-      <div class="footer-bottom">
+          <p>🕒 Mon–Sat: 10am – 8pm<br />🕒 Sunday: 10am – 7pm</p>
+        </section>
+      </nav>
+
+      <p class="footer-bottom">
         &copy; 2026 A1 Mini Market. Specialty Imports.
-      </div>
+      </p>
     </footer>
+
     <script src="script.js"></script>
   </body>
 </html>
